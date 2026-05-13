@@ -1,0 +1,149 @@
+/* Global Styles */
+
+body {
+    font-family: 'Inter', sans-serif;
+    scroll-behavior: smooth;
+    background-color: #ffffff;
+    color: #041e42;
+}
+
+/* Typography */
+
+h1,
+h2,
+h3,
+h4,
+.navbar-brand {
+    font-family: 'Oswald', sans-serif;
+    letter-spacing: 1px;
+}
+
+/* Navbar */
+
+.navbar {
+    background-color: #041e42 !important;
+    padding: 1rem 0;
+}
+
+.navbar-brand,
+.nav-link {
+    color: #ffffff !important;
+}
+
+.nav-link:hover {
+    color: #dc0409 !important;
+}
+
+/* Hero Section */
+
+#home {
+    background: linear-gradient(to right, #041e42, #0b2d63);
+}
+
+#home p {
+    color: #979ca2;
+}
+
+/* Buttons */
+
+.btn-danger {
+    background-color: #dc0409;
+    border: none;
+}
+
+.btn-danger:hover {
+    background-color: #b00307;
+}
+
+.btn-outline-light:hover {
+    color: #041e42;
+}
+
+/* Section Headings */
+
+section h2 {
+    color: #041e42;
+}
+
+/* Cards */
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 12px;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+.card-title {
+    color: #041e42;
+}
+
+.card-text {
+    color: #555555;
+}
+
+/* Programs Section */
+
+#programs {
+    background-color: #f8f9fa;
+}
+
+/* Why Dawg Pound Section */
+
+#why-us {
+    background-color: #041e42 !important;
+}
+
+#why-us .bg-black {
+    background-color: #0b2d63 !important;
+    border-left: 4px solid #dc0409;
+    transition: transform 0.3s ease;
+}
+
+#why-us .bg-black:hover {
+    transform: translateY(-6px);
+}
+
+#why-us h2,
+#why-us h3,
+#why-us p {
+    color: #ffffff;
+}
+
+/* CTA Section */
+
+.bg-danger {
+    background-color: #dc0409 !important;
+}
+
+/* Footer */
+
+footer {
+    background-color: #041e42 !important;
+}
+
+footer a:hover {
+    color: #dc0409 !important;
+}
+
+/* Hero Image */
+
+#home img {
+    border-radius: 16px;
+    border: 4px solid #dc0409;
+    transition: transform 0.3s ease;
+}
+
+#home img:hover {
+    transform: scale(1.02);
+}
+
+/* Section Spacing */
+
+section {
+    padding-top: 100px !important;
+    padding-bottom: 100px !important;
+}
